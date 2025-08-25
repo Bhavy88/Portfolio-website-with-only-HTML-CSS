@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavya's Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Bhavya's Portfolio</div>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/">About</a></li>
+                <li><a href="/">Services</a></li>
+                <li><a href="/">Projects</a></li>
+                <li><a href="/">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                Hi, My name is <span class="purple">Bhavya</span>
+                <div>and I am a passionate</div>
+                <div>Web Developer</div>
+                <span id="element"></span>
+            </div>
+            <div class="rightSection">
+                <img src="programmer.png" alt="programmer image">
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="secondSection">
+            <span class="text-gray">What I have done so far</span>
+            <h1>Work Experience</h1>
+            
+            <div class="box">
+                <!-- HTML Developer -->
+                <div class="vertical">
+                    <img class="image-top" src="https://img.icons8.com/color/48/000000/html-5.png" alt="HTML">
+                    <div class="vertical-title">HTML Developer (2023-2025)</div>
+                    <div class="vertical-desc">
+                        Developed and maintained responsive web pages using HTML, CSS, and JavaScript.
+                    </div>
+                </div>
+
+                <!-- CSS Specialist -->
+                <div class="vertical">
+                    <img class="image-top" src="https://img.icons8.com/color/48/000000/css3.png" alt="CSS">
+                    <div class="vertical-title">CSS Specialist (2023-2025)</div>
+                    <div class="vertical-desc">
+                        Created modern UI designs with Flexbox and Grid, ensured cross-browser compatibility.
+                    </div>
+                </div>
+
+                <!-- JavaScript Developer -->
+                <div class="vertical">
+                    <img class="image-top" src="https://img.icons8.com/color/48/000000/javascript.png" alt="JavaScript">
+                    <div class="vertical-title">JavaScript Developer (2024-2025)</div>
+                    <div class="vertical-desc">
+                        Implemented interactive features, DOM manipulation, and ES6+ improvements.
+                    </div>
+                </div>
+
+                <!-- React Developer -->
+                <div class="vertical">
+                    <img class="image-top" src="https://img.icons8.com/color/48/000000/react-native.png" alt="React">
+                    <div class="vertical-title">React Developer (2024-2025)</div>
+                    <div class="vertical-desc">
+                        Built reusable components, managed state with hooks, integrated APIs.
+                    </div>
+                </div>
+
+                <!-- Backend Developer -->
+                <div class="vertical">
+                    <img class="image-top" src="https://img.icons8.com/color/48/000000/nodejs.png" alt="Node.js">
+                    <div class="vertical-title">Backend Developer (2025)</div>
+                    <div class="vertical-desc">
+                        Developed backend APIs using Node.js & Express, handled authentication and databases.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Bhavya's Developer Portfolio</h3>
+                <p>Passionate web developer building modern and responsive websites.</p>
+            </div>
+
+            <div class="footer-second">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-third">
+                <h4>Skills</h4>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>React</li>
+                    <li>Node.js</li>
+                </ul>
+            </div>
+
+            <div class="footer-four">
+                <h4>Contact</h4>
+                <ul>
+                    <li>Email: bhavya@example.com</li>
+                    <li>Phone: +91 9876543210</li>
+                    <li>Location: India</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer', 'Software Engineer'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+</html>
